@@ -182,6 +182,7 @@ Pairs where the same speaker used both forms. Neither is an error and neither ne
 - **ne** / **nen**: *nen tsjiepmuile*, *nen tech hoofdstad*, *nen rotten aap*, all three with a
   consonant behind them where the rule gives *ne*. Same shape as *den deur*: the liaison explains
   much of the determiner system and evidently not all of it
+- **wa dadde moe weten**: *what you have to know*, given as a heading, so the doubling needs no main clause
 - **dadde** / **dage**: *dat ge*, both from the same speaker
 - **mijn** / **mijne** / **mijnen**: *mijn kop*, *mijne weg*, *mijnen tik*. The first two both
   sit in front of a consonant, so the liaison does not sort them

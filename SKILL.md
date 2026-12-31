@@ -239,6 +239,8 @@ sprinkled on.
 - *de manier **waarop dat** et misloopt*: not "waarop et misloopt"
 - *kweet nie **wie dat** da gedaan heeft*, ***hoe dat** ge da doet*, ***wanneer dat** em komt*
 
+It holds without a main clause too, in a heading or a label: ***wa dadde** moe weten*, not "wa ge moet weten".
+
 Where the clause would run *waarop dat et*, the *et* is swallowed: **waarop dat misloopt**.
 
 ### Three languages at once

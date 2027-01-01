@@ -721,6 +721,10 @@ sparsely written down, so the speaker in the room is the only authority.
 **`uitspraken.md`** holds what was said and what it means; **`corrections.md`** holds the
 guesses that were wrong; this file holds only what is settled.
 
+**Look a word up before you gloss it.** The [Vlaams Woordenboek](http://www.vlaamswoordenboek.be)
+has most of them, at `/definities/term/<word>`. *Zoekt da keer op, stop mee accent te raden.* And a
+form that was typed once and that no dictionary has is a typo until the speaker says it is not.
+
 **Uncertainty is not published.** A form that is not settled does not belong here with a hedge
 attached, it belongs in `uitspraken.md` and nowhere else. *Alster onduidelijkheid moede daar
 geen 2 zinnen aan besteden, gewoon beter nie publishen dan. Tis publiekelijk.* Two sentences

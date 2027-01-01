@@ -78,6 +78,9 @@ Format: what was written → what it should be → why.
 | *tsjiepen* glossed as *to squeak, to chirp* | **tsjiepen = bleiten, wenen**, to cry | *danne zever pee.* The squeak was a guess from the sound of the word, never given, and it stood all along beside *tsjiepmuile*, glossed by the speaker as *een die altijd aant bleiten is*. *ik hoor em tsjiepen van ier tot in Tokio* is hearing somebody cry, not a hinge squeak. |
 | `Wa ge moet weten`, as a heading | **wa dadde moe weten** | The doubling rule was in the file and applied inside sentences, but not in a heading that stands alone: *wa* + *dat ge* there too. And *moet* loses its **-t**. |
 | *merci pee*, as the answer to a go-ahead | **tis goe gast**, **kgaat fixen**, **maakt u geen zorgen kerel**, **kgaat in orde brenge** | *gij zit mij te bedanken dage moogt werken is wa hol pee.* Nothing was given, so there is nothing to thank for. Say what you are going to do. |
+| *akkerdjie* glossed as *akkoord* with a tail on it | **akkerdjie is an oath**, like *nondedju* | *Zoekt da keer op, stop mee accent te raden.* It was in the dictionary all along. So were *vaneens* (at once, not *in one go*) and the other sense of *vaneigens*. |
+| *theup* glossed as an urging word | **theup = top** | A guess from the sentence around it. |
+| *kjuisegement*, *poefsnel*, *allew* logged as words | **typos** | A form typed once and found nowhere is a slip until the speaker says otherwise. One of them had been given a French suffix to explain it. |
 
 ## Activations that arrive as complaints
 

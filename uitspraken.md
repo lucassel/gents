@@ -200,11 +200,11 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *ja kuis da keer op* | yes, clean that up | **opkuisen** |
 | *kga da zelf wel uitkuisen* | I'll clean it out myself | **uitkuisen** |
 | *is allemaal deel van de 'cook' dawe gaan doen sebiet* | that we are going to do in a moment | **sebiet**, French *subit* |
-| *ma da da gewoon laadt 'vaneigens' wanneer* | that it just loads by itself | **vaneigens**, of its own accord |
-| *doe het vaneens grondig e* | then do it thoroughly in one go | **vaneens** |
+| *ma da da gewoon laadt 'vaneigens' wanneer* | that it just loads by itself | **vaneigens**, of its own accord here; also *of course* ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/vaneigens)) |
+| *doe het vaneens grondig e* | then do it thoroughly right away | **vaneens**, at once ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/vaneens): *onmiddellijk*) |
 | *snok het er uit* | yank it out | **snokken** |
 | *ge ga verschieten van wa datij kon* | you'll be amazed at what he could do | **verschieten**, to be startled |
-| *da is gij die weer teveel foefelt aan uw kant* | that is you fiddling too much again on your side | **foefelen** |
+| *da is gij die weer teveel foefelt aan uw kant* | that is you messing about too much again on your side | **foefelen**; the [Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/foefelen) has it as tucking something away, on the sly or clumsily |
 | *zou gij da moeten bricoleren ofwa* | would you have to cobble that together or what | **bricoleren**, French, with **ofwa** |
 | *echt geen goeie piste zijn momenteel* | not a good way to go right now | **piste**, a line to follow, French |
 | *maatje damn wa een merde is mij da hier* | what a mess this is | **wa … is mij da**, the *mij* of indignation; **merde** |
@@ -253,6 +253,7 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *ik zit da ier letterlijk uit de grond te stampen* | I'm building this from nothing here | **uit de grond stampen** |
 | *kijk ne keer wat er vollembak af te lezen is* | have a look what can be read off it, full on | **vollembak** |
 | *ja theup* | yes, great | **theup** = top. Given by the speaker, against a guess that it was there to set something going |
+| *akkerdjie ja* | damn, yes | **akkerdjie**, an oath like *nondedju*, from French *sacré … dieu* ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/akkerdjie)) |
 | *daarmee dat er zoveel systemen zijn wa* | that is why there are so many | **daarmee dat**, that is why |
 | *tegen dat het in de sim zit* | by the time it is in there | **tegen dat** |
 | *ma zelf da nie* | not even that | **zelf** for *zelfs* |

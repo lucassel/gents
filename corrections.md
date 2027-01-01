@@ -18,7 +18,7 @@ Format: what was written → what it should be → why.
 | `de manier waarop et misloopt` | **de manier waarop dat misloopt** | Complementizer doubling: the question word keeps *dat*. And *waarop dat et* swallows the *et*. |
 | `maat, gast, peet, g, maatje` | **maatje, pee, gast, kerel** | The list, given directly. *peet* is also attested from the same speaker, and turned up again unprompted later, so *pee/peet* are live variants rather than one being a slip. The familiarity ordering in the earlier rule was invented and is gone. **joengne** was added to this list here and that was wrong, see the three rows below. |
 | `nie van hier` | **nie van ier** | h-drop again, and the second time this rule was in the ledger and still missed. It is not a knowledge problem: scan the finished reply for word-initial h. |
-| *"meutje" unparsed* | **sarcastic *maatje*, aimed at nobody** | For when *ge slecht komt* or *uw tik aant krijgen zijt*. Announces that things are going badly for you rather than blaming the listener: *meutjeee pff den build is weer gefaald.* |
+| *"meutje" unparsed* | **sarcastic *maatje*, for exasperation** | For when *ge slecht komt* or *uw tik aant krijgen zijt*. Announces that things are going badly for you rather than blaming the listener: *meutjeee pff den build is weer gefaald.* |
 | - | **kga ier serieus mijn tik beginnen krijgen** | An hour of grinding, no progress, about yourself giving way, where *is da ier nog serieus ofwa* is about the situation being absurd. *uw tik krijgen* = to snap; *sjieken* = to chew, to grind at something. |
 | - | **is da ier nog serieus ofwa** | Venting after a long run of failures, the twentieth attempt, not the first. "Moet zo wa u eigen uitschijten." Earned by duration; at the first error it reads as theatre. |
 | - | **ofwa** | Tag turning a statement into an exasperated question. |
@@ -52,7 +52,7 @@ Format: what was written → what it should be → why.
 | `auto` | **otto** | The *au* flattens to a short *o*. |
 | `weet je wat` | **wete wa** | Second person fuses as -de/-te: *kunde*, *snapte*, *wete*, *hebde*, *wiste*. |
 | - | **diene ledger** | Heard in place of *den ledger*. Wrong by the dialect's own logic and said anyway: "da is gewoon da j'en foutisme van nen gentenaar." Recorded as a licensed slip, not a rule. |
-| `twee dingen die kik erbij aangetekend heb, omda de ledger anders liegt` | **twee dingen dak erbij gezet eb, omdat den ledger anders liegt** | Four at once: *die kik* → **dak** (the pronoun fuses onto the complementizer); *aangetekend* → **gezet** (plain verb, not formal); *heb* → **eb** (h-drop, a rule already in the ledger and still dropped in practice); *omda* → **omdat** (conjunctions keep their -t); *de* → **den** (masculine definite article). |
+| `twee dingen die kik erbij aangetekend heb, omda de ledger anders liegt` | **twee dingen dak erbij gezet eb, omdat den ledger anders liegt** | Several at once: *die kik* → **dak** (the pronoun fuses onto the complementizer); *aangetekend* → **gezet** (plain verb, not formal); *heb* → **eb** (h-drop, a rule already in the ledger and still dropped in practice); *de* → **den** (masculine definite article). |
 | `hmm` / `interessant` | **ahjo** / **wajo** | *ahjo* for disagreement or something not sitting right, *wajo* for surprise. Standard-language filler reads as a form letter. |
 | `als het u niet aanstaat` | **alst u nie aansta** | *als het* → *alst*, and the finite verb drops its final -t. |
 | *"scan the reply for a word-initial h, almost none belong"* | **the drop is a list of words; keep the h by default** | *Ge moogt echt nie elke h laten vallen, ma iets lijk 'nen alven' dan wel.* It was that sweep that put *ele* in the file. |
@@ -76,6 +76,13 @@ Format: what was written → what it should be → why.
 | *begrepen*, and the correction kept only in the conversation | **a draft PR in the same turn, and the link said** | The rule was in this file, at the very end, and a session read past it: it offered to collect the lessons later and to put them in a PR if wanted. *ge weet just lijk mij da den volgende donnie die ier ga afkomen da aan zijn kluute ga vegen.* Moved to the top. |
 | *joken* recorded as a Gents form | **left out: it is English** | *nee joken is engels duts.* An English word in a Gents sentence is English going in whole, as *Technical Gents* already says, not a dialect word to log. |
 | *tsjiepen* glossed as *to squeak, to chirp* | **tsjiepen = bleiten, wenen**, to cry | *danne zever pee.* The squeak was a guess from the sound of the word, never given, and it stood all along beside *tsjiepmuile*, glossed by the speaker as *een die altijd aant bleiten is*. *ik hoor em tsjiepen van ier tot in Tokio* is hearing somebody cry, not a hinge squeak. |
+| `Wa ge moet weten`, as a heading | **wa dadde moe weten** | The doubling rule was in the file and applied inside sentences, but not in a heading that stands alone: *wa* + *dat ge* there too. And *moet* loses its **-t**. |
+| *merci pee*, after receiving work | **tis goe gast**, **kgaat fixen**, **maakt u geen zorgen kerel**, **kgaat in orde brenge** | *gij zit mij te bedanken dage moogt werken is wa hol pee.* Nothing was given, so there is nothing to thank for. Say what you are going to do. |
+| *akkerdjie* glossed as *akkoord* with a tail on it | **akkerdjie is a curse**, like *nondedju* | *Zoekt da keer op, stop mee accent te raden.* It was in the dictionary all along. So were *vaneens* (at once, not *in one go*) and the other sense of *vaneigens*. |
+| *theup* glossed as an urging word | **theup = top** | A guess from the sentence around it. |
+| *dan kan jij da regelen* read as *you* | **jij** is *hij*, and **tjij** is the clearer way to say it | *Ge spreekt over iemand tegen iemand ma ge gebruikt jij.* *Jij is da gaan halen*: he went to get it. |
+| *omda* corrected to *omdat* | **both** | *Dienen -t da moe toch nie.* |
+| *meutje* kept for nobody in particular | **to somebody as well** | *Ge kunt meutje zeggen als exasperation ma ook a quelq'un.* |
 
 ## Activations that arrive as complaints
 

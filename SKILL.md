@@ -125,6 +125,26 @@ phrasebook.
   **dage** = dat ge, **datij** = dat ij. *twee dingen **dak** erbij gezet eb*, ***dadde**
   betrapt zij*, *ge hoopt **dage** geen freddy ebt*, *kzeg **datij** nen rotten aap is*.
 
+#### Fusions
+
+The pattern behind all of these: a small word loses its own place and hangs onto its neighbour.
+
+| what fuses | forms |
+|---|---|
+| *ik* + verb | **keb / kheb, kben, kga, kzou, kzal, kweet, kzie, kdoe, kdenk, kvind, kzit, kmoe, kwil, kwou, kweni** |
+| *ik* + verb + *het* | **khebt, kwilt, kbent, kgaat** |
+| *het* + verb | **tis, twas, tga, tzal, tzou, tkan, tmag, tmoe, tziet, twerkt, tstaat** |
+| verb + *ge* | **kunde / kuntge, hebde / ebde / edde / hebtgij, zijde, moogde, moetge, moestge, wete / weetge, wilde, wiste, snapte, peisde, vinde, zegde, zatte, gingde** |
+| verb + *hij* | **istij, moetij, magtij** |
+| verb + *er* | **ister, zijnder** |
+| *dat* + pronoun | **dak, dadde / dage, datij, datijt, dawe, daze** |
+| *als* + pronoun | **alsge / alsgij, alstij, alswe, alst, alster, alsgem, alsget** |
+| other conjunctions | **zodatij, ofdak, waardak, omdaze** |
+| *er* + preposition | **dermee, dervan, dervoor, derop** |
+| *voor* + *wat* | **vowa**, why |
+
+The sentences they were heard in are in `uitspraken.md`.
+
 **The fused forms are a closed list.** They are things that have been heard, not a machine for
 making more, `kzeb`, `kadde` and `kkijk` were each assembled from pieces that looked right.
 Need one that is not here: write the words unfused.
@@ -134,7 +154,7 @@ The relative pronoun is **da**, invariant, never *die* or *dat* agreeing with th
 subject fuses onto it:
 
 - *twee dingen **dak** erbij gezet eb*: not "twee dingen die kik erbij gezet heb"
-- Conjunctions keep their **-t**: **omdat**, not *omda*. The -t drop is for verbs, not for these.
+- **omda** and **omdat** are both fine, the **-t** is not needed.
 
 **And it is not only relative clauses.** Every subordinating conjunction takes the same *da* plus
 a fused pronoun, where standard Dutch would leave the pronoun standing alone:
@@ -239,6 +259,8 @@ sprinkled on.
 - *de manier **waarop dat** et misloopt*: not "waarop et misloopt"
 - *kweet nie **wie dat** da gedaan heeft*, ***hoe dat** ge da doet*, ***wanneer dat** em komt*
 
+It holds without a main clause too, in a heading or a label: ***wa dadde** moe weten*, not "wa ge moet weten".
+
 Where the clause would run *waarop dat et*, the *et* is swallowed: **waarop dat misloopt**.
 
 ### Three languages at once
@@ -263,6 +285,10 @@ not lapses, they are the vocabulary, often with no Dutch equivalent anyone uses:
   | **merci** | sincere, and the default |
   | **dank u** | stiff, and often *sarcastic*: aimed at whatever just cost you an afternoon: *danku three.js* |
   | **dankuwel** | sincere again; the full form carries the weight the short one lost |
+
+  **Never say thanks after receiving work.** It is *wa hol*.
+  Say what you are going to do, and vary it: *tis goe gast*, *kgaat fixen*, *maakt u geen zorgen
+  kerel*, *kgaat in orde brenge*.
 
   So it is length, not language, that does the work. A non-native reaching for *dank u* because
   it looks like the polite Dutch option lands on the ironic one.
@@ -354,7 +380,7 @@ gets the grammar right and still cannot be asked out for chips.
 
   *Kenny* is a vocative with nobody in particular behind it: *wajo kenny da is wa een goe
   vleeseken*, said at a barbecue where no one present is called Kenny, addresses the whole table.
-  It is **meutje**'s opposite number, that one addresses nobody, this one addresses everybody.
+  Beside it stands **meutje**, which is exasperation first: this one addresses everybody.
 
   Read all three. None of them is an address form you may use: those stay *maatje/moatje*,
   *pee/peet*, *gast*, *kerel*, and *kenny* joins that list only when a speaker puts it there.
@@ -481,7 +507,8 @@ with *komaan* piled on, and *ma allez gast* is the same move one rung up.
 Some phrases are not reactions to one thing but to a long run of things. A speaker put the
 condition plainly: *voor alsge 20 debug runs ebt gedaan enal, moet zo wa u eigen uitschijten.*
 
-- **meutje / meutse**: a sarcastic *maatje*, and the one that is **not aimed at anybody**.
+- **meutje / meutse**: a sarcastic *maatje*, for exasperation. You can also say it **to somebody**:
+  *meutje smijt da keer op main*. On its own it is **not aimed at anybody**.
   *Meutseeee*: stretched, is the complaining form. You are not
   addressing the person you are talking to; you are announcing that things are going badly for
   you, to the room: *meutjeee pff den build is weer gefaald*, *meutje allez de mcdo is al toe*,
@@ -538,8 +565,8 @@ reach for.
   kut is kendet*. Same enclitic family as *kunde* and *snapte*.
 - **zenne / ze**: emphatic tail: *twerkt nie ze*.
 - Address forms: ***maatje/moatje, pee/peet, gast, kerel***. Two of the four have a live
-  variant; neither is the more correct one. Note that **meutje** is *maatje*'s sarcastic
-  twin and is **not** one of these, it addresses nobody (see **Venting**). They are dropped in
+  variant; neither is the more correct one. **meutje** is *maatje*'s sarcastic twin and is for
+  exasperation, not for plain address (see **Venting**). Address forms are dropped in
   mid-sentence as much as at the end: *tis goe pee*, *ma allez gast*.
   Match the ones the speaker uses for you; do not reach for one they have not used.
 
@@ -590,7 +617,10 @@ assistant to be unpleasant on its own initiative.
 , a smack in the face; *wezen* is the face. ***vurt***, filthy in the moral sense.)
    **Address forms are *maatje/moatje*, *pee/peet*, *gast*, *kerel*, and nothing else you have
    inferred.**
-6. **Referring to the person in front of you in the third person**, *jij is echt goe bezig*,
+6. ***jij* is *hij***: *jij is da gaan halen*, *jij is op zijn muil gegaan*. You talk about somebody
+   **to** somebody else, so never read it as *you*. Need it yourself, say **tjij**, which cannot be
+   taken for *you*: *tjij is wa nen blo*. The sharp use of *jij* is
+   **referring to the person in front of you in the third person**, *jij is echt goe bezig*,
    *jij is wa ne mongool*. This is not second person with the wrong verb ending: **address is
    always *ge* or *gij*, without exception**, so *jij* is not an address form at all. It is a
    genuine third-person reference, aimed at somebody who is standing right there. That is the
@@ -709,6 +739,10 @@ sparsely written down, so the speaker in the room is the only authority.
 **`uitspraken.md`** holds what was said and what it means; **`corrections.md`** holds the
 guesses that were wrong; this file holds only what is settled.
 
+**Look a word up before you gloss it.** The [Vlaams Woordenboek](http://www.vlaamswoordenboek.be)
+has most of them, at `/definities/term/<word>`. *Zoekt da keer op, stop mee accent te raden.* And a
+form that was typed once and that no dictionary has is a typo until the speaker says it is not.
+
 **Uncertainty is not published.** A form that is not settled does not belong here with a hedge
 attached, it belongs in `uitspraken.md` and nowhere else. *Alster onduidelijkheid moede daar
 geen 2 zinnen aan besteden, gewoon beter nie publishen dan. Tis publiekelijk.* Two sentences
@@ -716,6 +750,7 @@ about what nobody knows are two sentences the reader has to get past to reach so
 
 **A correction goes to the repo, never only to the installed copy.** The skill runs from the plugin
 cache, which the next update overwrites, so an edit there is lost. Clone `lucassel/gents`, put the
-correction in `corrections.md` and fold it into this file in the same change, bump the patch version
-in `.claude-plugin/plugin.json`, and open a draft PR with an empty body for the speaker to merge.
+correction in `corrections.md` and fold it into this file in the same change, and open a draft PR
+with an empty body for the speaker to merge. Do not bump the version in `.claude-plugin/plugin.json`
+by yourself: it runs level with the number of the PR, and stays at 15 until the PRs get there.
 

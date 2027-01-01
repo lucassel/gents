@@ -169,6 +169,176 @@ are phone-keyboard shorthand, *tis properder om nen echten 't te zetten*. Do not
 | *ja allo ook nie mis* | *ja allo* is a good one too | said of *ja allo* offered back as new; it was already here |
 | *danne zever pee, tsjiepen is bleiten, wenen* | that's nonsense, mate: *tsjiepen* is to cry | said to *tsjiepen* glossed as *to squeak*. **danne zever**, here with *zever* where *dien skill trekt wa op geen meter* had *ziever* |
 | *diene mof is a german. its a slang/slur from nazi times* | *mof* is a German | **mof**, the gloss given for *dienen mof* in the *kkijk* row. A slur, not a neutral word for a German. Written *diene* here, *dienen* in the original |
+| *wa dadde moe weten* | what you have to know, as a heading | given against *wa ge moet weten*: the doubling needs no main clause, and *moet* loses its **-t** |
+| *maatje gij zit mij te bedanken dage moogt werken is wa hol pee* | thanking me for being allowed to work sounds hollow | a *merci pee* after a go-ahead, called what it is: **hol** |
+| *moet nie zeggen merci pee als ge moogt werken* | don't say *merci pee* when you are allowed to work | what to say instead came with it: *tis goe gast*, *kgaat fixen*, *maakt u geen zorgen kerel*, *kgaat in orde brenge*, *azo van dien* |
+| *tjij is wa nen blo* | he is a bit of a blo | **tjij** = *hij* |
+| *jij is da gaan halen* | he went to get it | **jij** = *hij* |
+| *jij is op zijn muil gegaan* | he fell flat on his face | **jij** = *hij*; **op zijn muil gaan** |
+| *dan kan jij da regelen* | then he can arrange it | **jij** = *hij*. It had been read here as *you* |
+| *dus ge spreekt over iemand tegen iemand ma ge gebruikt jij* | you talk about somebody to somebody, and use *jij* | the rule for **jij**, in the speaker's words. On the confusion it gives: *daarom dage beter tjij zegt* |
+
+### Gathered from ordinary talk
+
+Picked out of some five thousand messages in Gents, written to get work done and not to explain the language.
+**Nobody was asked about these.** The quotes are literal, cut down to the piece that matters, with names of the work left out; the meanings are read from the sentence around them,
+so they can be wrong. A quote can be a piece of a longer message.
+
+| uitspraak | wa et betekent | wa er in zit |
+|---|---|---|
+| *schoon e pee, tis eindelijk van da* | lovely, and about time too | **tis van da**: the moment is there |
+| *alst van da is kendet* | when it comes to that | **alst van da is**, the same phrase again |
+| *ik versta mij der nie aan ze maatje* | I can make nothing of it | **u verstaan aan iets** |
+| *nu zijt gij helemaal het noorden kwijt ze maatje* | now you have lost your bearings completely | **het noorden kwijt zijn**, French *perdre le nord* |
+| *gij zij zo rond de pot aant draaien* | you are beating about the bush | **rond de pot draaien**, and **zij** for *zijt* |
+| *ik kan de bomen en het bos nie meer zien* | I can't see the wood for the trees | with **en**, both of them gone |
+| *zo da iedereen wa meer in zijn lijnen kleurt* | so that everybody sticks to his own part | **in zijn lijnen kleuren** |
+| *of isda ier gewoon een lopende kraan aan miserie?* | or is it just one endless stream of misery here | **een lopende kraan aan miserie** |
+| *wa kan mij een tafelke schelen* | what do I care about a little table | **wa kan mij … schelen**, and **tafelke** |
+| *geen goesting in die masten* | I don't feel like doing those masts | **goesting**, appetite for a thing |
+| *amai nog nie* | and how | **amai nog nie**: looks like a no and is a loud yes |
+| *amai amai amai. wel wa weirk aan azuu* | my my, that is quite some work | **amai** three times; **weirk** and **azuu**, *werk* and *azo* as they sound |
+| *AMAI MIJN STAD LOL WA DOE GIJ PEE* | wow, my city | **amai** as awe, in capitals that mean it |
+| *wreed schuune pee* | really beautiful | **schuune** = schone; **wreed** as the intensifier again |
+| *kga bleiten maatje!!!* | I'm going to cry | **bleiten** out of joy, at something beautiful |
+| *waarom zit gij op uw fluit terwijl* | why are you sitting there doing nothing while | **op uw fluit zitten**, a third one beside *in uw anden* and *staan spelen* |
+| *ja kuis da keer op* | yes, clean that up | **opkuisen** |
+| *kga da zelf wel uitkuisen* | I'll clean it out myself | **uitkuisen** |
+| *dawe gaan doen sebiet* | that we are going to do in a moment | **sebiet**, French *subit* |
+| *ma da da gewoon laadt 'vaneigens' wanneer* | that it just loads by itself | **vaneigens**, of its own accord here; also *of course* ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/vaneigens)) |
+| *doe het vaneens grondig e* | then do it thoroughly right away | **vaneens**, at once ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/vaneens): *onmiddellijk*) |
+| *snok het er uit* | yank it out | **snokken** |
+| *ge ga verschieten van wa datij kon* | you'll be amazed at what he could do | **verschieten**, to be startled |
+| *da is gij die weer teveel foefelt aan uw kant* | that is you messing about too much again on your side | **foefelen**; the [Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/foefelen) has it as tucking something away, on the sly or clumsily |
+| *zou gij da moeten bricoleren ofwa* | would you have to cobble that together or what | **bricoleren**, French, with **ofwa** |
+| *echt geen goeie piste zijn momenteel* | not a good way to go right now | **piste**, a line to follow, French |
+| *maatje damn wa een merde is mij da hier* | what a mess this is | **wa … is mij da**, the *mij* of indignation; **merde** |
+| *een object dat noemt noordpijl?* | an object called noordpijl | **noemen** for *heten* |
+| *hoe noemt da int echt* | what is that really called | **noemen** for *heten* again |
+| *er zijn twee togen btw* | there are two counters | **toog**, plural **togen** |
+| *der zitten geen verdiepen* | there are no upper floors in it | **verdiep**, a storey |
+| *wie da nen velo eeft* | who has a bicycle | **velo** |
+| *aan mijnen copain te tonen* | to show my mate | **copain** |
+| *en we er alletwee content mee zijn* | and we are both happy with it | **content**, **alletwee** |
+| *traffiek* | traffic | **traffiek** |
+| *kga ook nog keer klappen* | I'll have a talk too | **klappen**, to talk |
+| *van mij moogde gij em wel aan en afleggen* | as far as I'm concerned you may switch it on and off | **aanleggen**, **afleggen** |
+| *eindelijk komaf mee aant maken* | finally getting it over and done with | **komaf maken mee** |
+| *zodat ik nie zoveel over ent weer moe* | so that I don't have to go back and forth so much | **over ent weer** |
+| *gij moe nie inzitten mee* | don't worry about | **inzitten mee** |
+| *kben daar nie rouwig om* | I'm not sorry about that | **nie rouwig om** |
+| *hij moet daar toch nie wakker van liggen* | he needn't lose sleep over it | **wakker liggen van** |
+| *doe ke chill* | take it easy | **ke** = keer, worn down; *doe kee chill* as well |
+| *een goeie richting weetwel* | a good direction, you know | **weetwel** as a closing tag |
+| *meutje gulder, tis wel een package e* | come on, you lot, it is a package after all | **gulder**, *you* in the plural, and **meutje** said to people |
+| *ge moogt gij nie zomaar* | you can't just go and | **ge … gij**: the subject said twice |
+| *nee gast wij gaan wij twee* | no mate, the two of us are going to | **wij … wij**, the same doubling |
+| *kzalkik da verder modellen* | I'll go on modeling it myself | **kzalkik**, the doubling in the first person |
+| *bij bruggen peiskik* | with bridges, I think | **peiskik**, beside *peisk* |
+| *azo saai da dit werk is lol* | how boring this work is | **azo … da … is** as an exclamation |
+| *das klein grut* | that's small stuff | **klein grut** |
+| *das lelijk en brol* | that's ugly and junk | **brol**, junk |
+| *das dikke zever* | that's utter rubbish | **dikke zever** |
+| *ja maatje da ljkt ier dik in orde* | yes, this looks thoroughly fine | **dik** as an intensifier |
+| *dik pee laat weten* | great, let them know | **dik** alone, as approval |
+| *da klinkt zotgoe* | that sounds insanely good | **zot-** glued on as an intensifier |
+| *ge zijt goe zot* | you're quite mad | **goe** as an intensifier |
+| *waterkanon eeft genen koepel* | a water cannon has no turret | **genen** |
+| *das toch nog ne zalige port* | that is still a wonderful one to do | **zalig** as praise |
+| *ja proper ge zijt er aant raken* | nice, you are getting there | **proper** as approval; **er raken** |
+| *maatje alloooo zijt ier plezant aant vinden ofwa* | oh come on, are you having fun here or what | **alloooo**, *allo* without the *ja*, stretched: a sign of annoyance. Given by the speaker, who wrote it out once more as *allloooooo* |
+| *tis gwn echt nie te doen* | it is unbearable | **nie te doen** |
+| *ge krijgt mij vies* | you are making me fed up | **iemand vies krijgen** |
+| *maatje echt ik kom zot van ulder* | you lot are driving me mad | **zot komen van**; **ulder** for *you* in the plural |
+| *leren om minder te neuten* | learn to whinge less | **neuten** |
+| *wa voor kleuterklas is da hier, gaan we nog beetje normaal doen?* | what sort of nursery school is this | a telling-off |
+| *kben weer te hard aant drammen e pee* | I'm going on about it too much again | **drammen** |
+| *ja zij keer nie zo weerspannig* | don't be so contrary | **weerspannig** |
+| *ok opletten geblazen* | careful now | **opletten geblazen** |
+| *ik zit da ier letterlijk uit de grond te stampen* | I'm building this from nothing here | **uit de grond stampen** |
+| *kijk ne keer wat er vollembak af te lezen is* | have a look what can be read off it, full on | **vollembak** |
+| *ja theup* | yes, great | **theup** = top. Given by the speaker, against a guess that it was there to set something going |
+| *akkerdjie ja* | damn, yes | **akkerdjie**, a curse like *nondedju*, from French *sacré … dieu* ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/akkerdjie)) |
+| *daarmee dat er zoveel systemen zijn wa* | that is why there are so many | **daarmee dat**, that is why |
+| *tegen dat het derin zit* | by the time it is in there | **tegen dat** |
+| *ma zelf da nie* | not even that | **zelf** for *zelfs* |
+| *just, hoe komt da da* | right, how come | **just** as an opener |
+| *zit daar precies een tralieske voor* | there seems to be a little grille in front | **precies** = it seems; **-ske** |
+| *ge zijt just niets aant doen* | you are doing nothing at all | **just niets** |
+| *das nen memory voor u den diene* | that one is for you | **den diene**, that one, standing alone |
+| *isda ver gereed* | is it nearly ready | **ver gereed**; *ver klaar* and *ver gedaan* as well |
+| *das wa loco e* | that's a bit crazy | **wa** in front of a Spanish word |
+| *om u efkes zoet te houden* | to keep you busy for a while | **zoet houden** |
+| *ik ben efkes op de baan* | I'm on the road for a bit | **op de baan** |
+| *want ik ga gaan maffen* | because I'm off to sleep | **maffen**, and **ga gaan** |
+| *we zijn begot wa tekst aant goed zetten maatje* | for God's sake, we are only putting some text right | **begot** in mid-sentence |
+| *pee tga beter de moeite zijn zee* | it had better be worth it | **de moeite**; **zee** = *ze*, stretched |
+| *tis mij eigenlijk zo beu aant raken* | I'm really getting sick of it | **mij beu raken** |
+| *tis mij genoeg me* | I have had enough of | **tis mij genoeg me**, beside *tis mij beu* |
+| *mee dage bezig zijt* | while you are at it | **mee dage**, now that you |
+| *waar scheelt er nog shit mee* | what is still wrong with it | **schelen**, to be wrong with |
+| *kwil dage toch een gooi doet naar die vensters* | I want you to have a go at those windows | **een gooi doen naar** |
+
+#### Fused forms, each as it was typed
+
+| form | stands for | heard in |
+|---|---|---|
+| **dawe** | dat we | *nu dawe toch bezig zijn* |
+| **daze** | dat ze | *terwijl daze animeren* |
+| **datijt** | dat hij het | *kwil datijt doet kendet* |
+| **zodatij** | zodat hij | *zodatij sebiet zotte data types ga hebben* |
+| **alsgij** | als gij | *alsgij da kapot hebt* |
+| **alstij** | als hij | *alstij da klaar eeft* |
+| **alswe** | als we | *alswe da ooit willen doen* |
+| **alster** | als er | *alster geen* |
+| **alsgem** | als ge hem | *alsgem nie vindt* |
+| **alsget** | als ge het | *alsget zelf kunt zien* |
+| **waardak** | waar dat ik | *ma degene waardak nie aan werk* |
+| **ofdak** | of dat ik | *kwil ke zien ofdak* |
+| **hebtgij, ebde, edde** | hebt ge | *ebde gij* |
+| **moetge** | moet ge | *da moetge maar zelf kiezen* |
+| **moestge** | moest ge | *moestge em afspelen* |
+| **kuntge** | kunt ge | *kuntge da keer beter stijlen* |
+| **weetge** | weet ge | *weetge nog* |
+| **zegde** | zegt ge | *zegde gij da* |
+| **peisde** | peist ge | *wa peisde zelf pee* |
+| **vinde** | vindt ge | *vinde gij da* |
+| **wilde** | wilt ge | *wilde da keer bekijken* |
+| **zatte** | zat ge | *wa zatte gij eigenlijk uit te spoken lol* |
+| **gingde** | gingt ge | *gingde daar nie* |
+| **moetij** | moet hij | *dan moetij* |
+| **magtij** | mag hij | *magtij pushen wa* |
+| **istij** | is hij | *ook al istij* |
+| **ister, zijnder** | is er, zijn er | *ister nog een plek* |
+| **khebt** | ik heb het | *khebt zelf gedaan* |
+| **kwilt** | ik wil het | *nee kwilt* |
+| **kbent** | ik ben het | *kbent nie meer zeker* |
+| **kmoe** | ik moet | *kmoe eerst* |
+| **kwou** | ik wou | *ja pee kwou chillen* |
+| **kzal** | ik zal | *kzal da later wel zien* |
+| **webben** | wij hebben | *webben daar geen tijd voor* |
+| **twas** | het was | *twas maar half maar twerkte wel* |
+| **tzou** | het zou | *tzou beter zijn* |
+| **tmag, tmoe** | het mag, het moet | *ma tmoe fair zijn, tmag nie gecheat worden* |
+| **tziet** | het ziet | *ma tziet er gewoon nie zo mooi uit* |
+| **tzal** | het zal | *tzal wel* |
+| **vowa, vo wa** | voor wat: why | *maatje vowa doe gij da weg?* |
+| **dermee, dervan, dervoor, derop** | ermee, ervan… | *weg dermee* |
+
+#### Particles
+
+| particle | what it does | heard in |
+|---|---|---|
+| **awel** | opens an answer or an explanation, very frequent | *awel, we moeten vooreerst zorgen da* |
+| **nieje** | a soft no | *nieje gij zij nog nie tevreden e?* |
+| **banee** | *ba nee*, beside *manee* | *banee niemand kijkt naar* |
+| **bwaja** | the yes beside *bwa nee* | *bwaja tis wel goe* |
+| **ahnee** | the opposite of *aja* | *ahnee hier is da geen goed idee* |
+| **ahzo** | oh, like that | *ahzo ja da is nog nie af e* |
+| **tgoh** | hesitation, beside *tgohja* | *tgoh ja* |
+| **oesje** | oops | *oesje nee* |
+| **sjah** | resignation | *aaaaah oke. sjah.* |
+| **cava** | never mind, leave it, where the table has it as a greeting | *nee cava kga da zelf fixen* |
 
 ### Not resolved, and left that way on purpose
 
@@ -183,6 +353,10 @@ Pairs where the same speaker used both forms. Neither is an error and neither ne
   consonant behind them where the rule gives *ne*. Same shape as *den deur*: the liaison explains
   much of the determiner system and evidently not all of it
 - **dadde** / **dage**: *dat ge*, both from the same speaker
+- **-eken**: a second one beside *vleeseken*. *enummeken*
+- **-jen**: a diminutive ending not in the file before. *beetjen*
+- **-muile**: a third one after all. *bleitmuile*
+- **precies**: *it seems*, not *exactly*; also *der zijn precies geen*. *precies een tralieske*
 - **mijn** / **mijne** / **mijnen**: *mijn kop*, *mijne weg*, *mijnen tik*. The first two both
   sit in front of a consonant, so the liaison does not sort them
 - **ulder** / **ulderen**: *their*; the bare form even in front of a vowel, so the liaison that

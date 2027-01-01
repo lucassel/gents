@@ -254,7 +254,6 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *ik zit da ier letterlijk uit de grond te stampen* | I'm building this from nothing here | **uit de grond stampen** |
 | *kijk ne keer wat er vollembak af te lezen is* | have a look what can be read off it, full on | **vollembak** |
 | *ja theup* | go on then | **theup**, to set something going |
-| *akkerdjie ja* | agreed, yes | **akkerdjie**, *akkoord* with a tail on it |
 | *daarmee dat er zoveel systemen zijn wa* | that is why there are so many | **daarmee dat**, that is why |
 | *tegen dat het in de sim zit* | by the time it is in there | **tegen dat** |
 | *ma zelf da nie* | not even that | **zelf** for *zelfs* |
@@ -334,7 +333,6 @@ so they can be wrong. A quote can be a piece of a longer message.
 | **tgoh** | hesitation, beside *tgohja* | *tgoh ja* |
 | **oesje** | oops | *oesje nee* |
 | **sjah** | resignation | *aaaaah oke. sjah.* |
-| **allew** | beside *allez* | *allew tis goed* |
 | **cava** | never mind, leave it, where the table has it as a greeting | *nee cava kga da zelf fixen* |
 
 ### Not resolved, and left that way on purpose

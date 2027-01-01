@@ -241,7 +241,7 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *waterkanon eeft genen koepel* | a water cannon has no turret | **genen** |
 | *das toch nog ne zalige port* | that is still a wonderful one to do | **zalig** as praise |
 | *ja proper ge zijt er aant raken* | nice, you are getting there | **proper** as approval; **er raken** |
-| *maatje alloooo zijt ier plezant aant vinden ofwa* | oh come on, are you having fun here or what | *allo* without the *ja*, stretched |
+| *maatje alloooo zijt ier plezant aant vinden ofwa* | oh come on, are you having fun here or what | **alloooo**, *allo* without the *ja*, stretched: a sign of annoyance. Given by the speaker, who wrote it out once more as *allloooooo* |
 | *tis gwn echt nie te doen* | it is unbearable | **nie te doen** |
 | *ge krijgt mij vies* | you are making me fed up | **iemand vies krijgen** |
 | *maatje echt ik kom zot van ulder* | you lot are driving me mad | **zot komen van**; **ulder** for *you* in the plural |

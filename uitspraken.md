@@ -258,7 +258,7 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *ik zit da ier letterlijk uit de grond te stampen* | I'm building this from nothing here | **uit de grond stampen** |
 | *kijk ne keer wat er vollembak af te lezen is* | have a look what can be read off it, full on | **vollembak** |
 | *ja theup* | yes, great | **theup** = top. Given by the speaker, against a guess that it was there to set something going |
-| *akkerdjie ja* | damn, yes | **akkerdjie**, an oath like *nondedju*, from French *sacré … dieu* ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/akkerdjie)) |
+| *akkerdjie ja* | damn, yes | **akkerdjie**, a curse like *nondedju*, from French *sacré … dieu* ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/akkerdjie)) |
 | *daarmee dat er zoveel systemen zijn wa* | that is why there are so many | **daarmee dat**, that is why |
 | *tegen dat het derin zit* | by the time it is in there | **tegen dat** |
 | *ma zelf da nie* | not even that | **zelf** for *zelfs* |
@@ -353,8 +353,6 @@ Pairs where the same speaker used both forms. Neither is an error and neither ne
   consonant behind them where the rule gives *ne*. Same shape as *den deur*: the liaison explains
   much of the determiner system and evidently not all of it
 - **dadde** / **dage**: *dat ge*, both from the same speaker
-- **omda / omdat**: *omda* turns up as well, and more than once, where `SKILL.md` says to keep the **-t**. *omda da in die folder zit*
-- **meutje**: said straight to somebody, with an order behind it, where `SKILL.md` says it addresses nobody. *meutje smijt da keer op main*
 - **-eken**: a second one beside *vleeseken*. *enummeken*
 - **-jen**: a diminutive ending not in the file before. *beetjen*
 - **-muile**: a third one after all. *bleitmuile*

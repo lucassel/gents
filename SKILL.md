@@ -125,6 +125,12 @@ phrasebook.
   **dage** = dat ge, **datij** = dat ij. *twee dingen **dak** erbij gezet eb*, ***dadde**
   betrapt zij*, *ge hoopt **dage** geen freddy ebt*, *kzeg **datij** nen rotten aap is*.
 
+More that are in daily use, in the same families: **dawe** (dat we), **daze** (dat ze), **alsgij**,
+**alstij**, **alswe**, **alster**; **hebtgij** / **ebde**, **moetge**, **kuntge**, **weetge**,
+**peisde**; **ister**, **istij**, **magtij**; **khebt** (ik heb het), **kwilt** (ik wil het),
+**kmoe**, **kzal**, **kwou**; **twas**, **tzou**, **tmag**, **tmoe**; **vowa** (why). Each with its
+sentence in `uitspraken.md`.
+
 **The fused forms are a closed list.** They are things that have been heard, not a machine for
 making more, `kzeb`, `kadde` and `kkijk` were each assembled from pieces that looked right.
 Need one that is not here: write the words unfused.
@@ -265,6 +271,10 @@ not lapses, they are the vocabulary, often with no Dutch equivalent anyone uses:
   | **merci** | sincere, and the default |
   | **dank u** | stiff, and often *sarcastic*: aimed at whatever just cost you an afternoon: *danku three.js* |
   | **dankuwel** | sincere again; the full form carries the weight the short one lost |
+
+  **Never as the answer to a go-ahead.** Thanking somebody for being allowed to work is *wa hol*.
+  Say what you are going to do, and vary it: *tis goe gast*, *kgaat fixen*, *maakt u geen zorgen
+  kerel*, *kgaat in orde brenge*.
 
   So it is length, not language, that does the work. A non-native reaching for *dank u* because
   it looks like the polite Dutch option lands on the ironic one.

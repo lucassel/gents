@@ -77,6 +77,7 @@ Format: what was written → what it should be → why.
 | *joken* recorded as a Gents form | **left out: it is English** | *nee joken is engels duts.* An English word in a Gents sentence is English going in whole, as *Technical Gents* already says, not a dialect word to log. |
 | *tsjiepen* glossed as *to squeak, to chirp* | **tsjiepen = bleiten, wenen**, to cry | *danne zever pee.* The squeak was a guess from the sound of the word, never given, and it stood all along beside *tsjiepmuile*, glossed by the speaker as *een die altijd aant bleiten is*. *ik hoor em tsjiepen van ier tot in Tokio* is hearing somebody cry, not a hinge squeak. |
 | `Wa ge moet weten`, as a heading | **wa dadde moe weten** | The doubling rule was in the file and applied inside sentences, but not in a heading that stands alone: *wa* + *dat ge* there too. And *moet* loses its **-t**. |
+| *merci pee*, as the answer to a go-ahead | **tis goe gast**, **kgaat fixen**, **maakt u geen zorgen kerel**, **kgaat in orde brenge** | *gij zit mij te bedanken dage moogt werken is wa hol pee.* Nothing was given, so there is nothing to thank for. Say what you are going to do. |
 
 ## Activations that arrive as complaints
 

@@ -199,7 +199,6 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *waarom zit gij op uw fluit terwijl* | why are you sitting there doing nothing while | **op uw fluit zitten**, a third one beside *in uw anden* and *staan spelen* |
 | *ja kuis da keer op* | yes, clean that up | **opkuisen** |
 | *kga da zelf wel uitkuisen* | I'll clean it out myself | **uitkuisen** |
-| *wa da ik wel keer wil doen is wa kjuisegement* | what I do want to do is some cleaning up | **kjuisegement**: *kuisen* with a French *-ement* behind it |
 | *is allemaal deel van de 'cook' dawe gaan doen sebiet* | that we are going to do in a moment | **sebiet**, French *subit* |
 | *ma da da gewoon laadt 'vaneigens' wanneer* | that it just loads by itself | **vaneigens**, of its own accord |
 | *doe het vaneens grondig e* | then do it thoroughly in one go | **vaneens** |

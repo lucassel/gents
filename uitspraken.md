@@ -252,7 +252,7 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *ok opletten geblazen* | careful now | **opletten geblazen** |
 | *ik zit da ier letterlijk uit de grond te stampen* | I'm building this from nothing here | **uit de grond stampen** |
 | *kijk ne keer wat er vollembak af te lezen is* | have a look what can be read off it, full on | **vollembak** |
-| *ja theup* | go on then | **theup**, to set something going |
+| *ja theup* | yes, great | **theup** = top. Given by the speaker, against a guess that it was there to set something going |
 | *daarmee dat er zoveel systemen zijn wa* | that is why there are so many | **daarmee dat**, that is why |
 | *tegen dat het in de sim zit* | by the time it is in there | **tegen dat** |
 | *ma zelf da nie* | not even that | **zelf** for *zelfs* |

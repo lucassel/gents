@@ -176,13 +176,13 @@ are phone-keyboard shorthand, *tis properder om nen echten 't te zetten*. Do not
 ### Gathered from ordinary talk
 
 Picked out of some five thousand messages in Gents, written to get work done and not to explain the language.
-**Nobody was asked about these.** The quotes are literal; the meanings are read from the sentence around them,
+**Nobody was asked about these.** The quotes are literal, cut down to the piece that matters, with names of the work left out; the meanings are read from the sentence around them,
 so they can be wrong. A quote can be a piece of a longer message.
 
 | uitspraak | wa et betekent | wa er in zit |
 |---|---|---|
 | *schoon e pee, tis eindelijk van da* | lovely, and about time too | **tis van da**: the moment is there |
-| *lijk in gta iv alst van da is kendet* | when it comes to that | **alst van da is**, the same phrase again |
+| *alst van da is kendet* | when it comes to that | **alst van da is**, the same phrase again |
 | *ik versta mij der nie aan ze maatje* | I can make nothing of it | **u verstaan aan iets** |
 | *nu zijt gij helemaal het noorden kwijt ze maatje* | now you have lost your bearings completely | **het noorden kwijt zijn**, French *perdre le nord* |
 | *gij zij zo rond de pot aant draaien* | you are beating about the bush | **rond de pot draaien**, and **zij** for *zijt* |
@@ -199,7 +199,7 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *waarom zit gij op uw fluit terwijl* | why are you sitting there doing nothing while | **op uw fluit zitten**, a third one beside *in uw anden* and *staan spelen* |
 | *ja kuis da keer op* | yes, clean that up | **opkuisen** |
 | *kga da zelf wel uitkuisen* | I'll clean it out myself | **uitkuisen** |
-| *is allemaal deel van de 'cook' dawe gaan doen sebiet* | that we are going to do in a moment | **sebiet**, French *subit* |
+| *dawe gaan doen sebiet* | that we are going to do in a moment | **sebiet**, French *subit* |
 | *ma da da gewoon laadt 'vaneigens' wanneer* | that it just loads by itself | **vaneigens**, of its own accord here; also *of course* ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/vaneigens)) |
 | *doe het vaneens grondig e* | then do it thoroughly right away | **vaneens**, at once ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/vaneens): *onmiddellijk*) |
 | *snok het er uit* | yank it out | **snokken** |
@@ -215,8 +215,8 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *wie da nen velo eeft* | who has a bicycle | **velo** |
 | *aan mijnen copain te tonen* | to show my mate | **copain** |
 | *en we er alletwee content mee zijn* | and we are both happy with it | **content**, **alletwee** |
-| *dingen als peds en traffiek* | pedestrians and traffic | **traffiek** |
-| *kga ook nog keer klappen mee props over licht* | I'll have a talk about light too | **klappen**, to talk |
+| *traffiek* | traffic | **traffiek** |
+| *kga ook nog keer klappen* | I'll have a talk too | **klappen**, to talk |
 | *van mij moogde gij em wel aan en afleggen* | as far as I'm concerned you may switch it on and off | **aanleggen**, **afleggen** |
 | *eindelijk komaf mee aant maken* | finally getting it over and done with | **komaf maken mee** |
 | *zodat ik nie zoveel over ent weer moe* | so that I don't have to go back and forth so much | **over ent weer** |
@@ -226,7 +226,7 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *doe ke chill* | take it easy | **ke** = keer, worn down; *doe kee chill* as well |
 | *een goeie richting weetwel* | a good direction, you know | **weetwel** as a closing tag |
 | *meutje gulder, tis wel een package e* | come on, you lot, it is a package after all | **gulder**, *you* in the plural, and **meutje** said to people |
-| *ge moogt gij nie zomaar consumers gaan lezen pee* | you can't just go and read those | **ge … gij**: the subject said twice |
+| *ge moogt gij nie zomaar* | you can't just go and | **ge … gij**: the subject said twice |
 | *nee gast wij gaan wij twee* | no mate, the two of us are going to | **wij … wij**, the same doubling |
 | *kzalkik da verder modellen* | I'll go on modeling it myself | **kzalkik**, the doubling in the first person |
 | *bij bruggen peiskik* | with bridges, I think | **peiskik**, beside *peisk* |
@@ -255,7 +255,7 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *ja theup* | yes, great | **theup** = top. Given by the speaker, against a guess that it was there to set something going |
 | *akkerdjie ja* | damn, yes | **akkerdjie**, an oath like *nondedju*, from French *sacré … dieu* ([Vlaams Woordenboek](http://www.vlaamswoordenboek.be/definities/term/akkerdjie)) |
 | *daarmee dat er zoveel systemen zijn wa* | that is why there are so many | **daarmee dat**, that is why |
-| *tegen dat het in de sim zit* | by the time it is in there | **tegen dat** |
+| *tegen dat het derin zit* | by the time it is in there | **tegen dat** |
 | *ma zelf da nie* | not even that | **zelf** for *zelfs* |
 | *just, hoe komt da da* | right, how come | **just** as an opener |
 | *zit daar precies een tralieske voor* | there seems to be a little grille in front | **precies** = it seems; **-ske** |
@@ -285,12 +285,12 @@ so they can be wrong. A quote can be a piece of a longer message.
 | **alsgij** | als gij | *alsgij da kapot hebt* |
 | **alstij** | als hij | *alstij da klaar eeft* |
 | **alswe** | als we | *alswe da ooit willen doen* |
-| **alster** | als er | *alster geen col is* |
+| **alster** | als er | *alster geen* |
 | **alsgem** | als ge hem | *alsgem nie vindt* |
 | **alsget** | als ge het | *alsget zelf kunt zien* |
 | **waardak** | waar dat ik | *ma degene waardak nie aan werk* |
 | **ofdak** | of dat ik | *kwil ke zien ofdak* |
-| **hebtgij, ebde, edde** | hebt ge | *ebde gij blender mcp pee* |
+| **hebtgij, ebde, edde** | hebt ge | *ebde gij* |
 | **moetge** | moet ge | *da moetge maar zelf kiezen* |
 | **moestge** | moest ge | *moestge em afspelen* |
 | **kuntge** | kunt ge | *kuntge da keer beter stijlen* |
@@ -300,15 +300,15 @@ so they can be wrong. A quote can be a piece of a longer message.
 | **vinde** | vindt ge | *vinde gij da* |
 | **wilde** | wilt ge | *wilde da keer bekijken* |
 | **zatte** | zat ge | *wa zatte gij eigenlijk uit te spoken lol* |
-| **gingde** | gingt ge | *gingde daar nie een Asset van maken* |
-| **moetij** | moet hij | *dan moetij de col nemen* |
+| **gingde** | gingt ge | *gingde daar nie* |
+| **moetij** | moet hij | *dan moetij* |
 | **magtij** | mag hij | *magtij pushen wa* |
-| **istij** | is hij | *ook al istij een host* |
+| **istij** | is hij | *ook al istij* |
 | **ister, zijnder** | is er, zijn er | *ister nog een plek* |
 | **khebt** | ik heb het | *khebt zelf gedaan* |
-| **kwilt** | ik wil het | *nee kwilt in de root* |
+| **kwilt** | ik wil het | *nee kwilt* |
 | **kbent** | ik ben het | *kbent nie meer zeker* |
-| **kmoe** | ik moet | *kmoe eerst met ped praten* |
+| **kmoe** | ik moet | *kmoe eerst* |
 | **kwou** | ik wou | *ja pee kwou chillen* |
 | **kzal** | ik zal | *kzal da later wel zien* |
 | **webben** | wij hebben | *webben daar geen tijd voor* |
@@ -354,7 +354,7 @@ Pairs where the same speaker used both forms. Neither is an error and neither ne
 - **-eken**: a second one beside *vleeseken*. *enummeken*
 - **-jen**: a diminutive ending not in the file before. *beetjen*
 - **-muile**: a third one after all. *bleitmuile*
-- **precies**: *it seems*, not *exactly*; also *der zijn precies geen peds*. *precies een tralieske*
+- **precies**: *it seems*, not *exactly*; also *der zijn precies geen*. *precies een tralieske*
 - **mijn** / **mijne** / **mijnen**: *mijn kop*, *mijne weg*, *mijnen tik*. The first two both
   sit in front of a consonant, so the liaison does not sort them
 - **ulder** / **ulderen**: *their*; the bare form even in front of a vowel, so the liaison that

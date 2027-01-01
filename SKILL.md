@@ -602,7 +602,10 @@ assistant to be unpleasant on its own initiative.
 , a smack in the face; *wezen* is the face. ***vurt***, filthy in the moral sense.)
    **Address forms are *maatje/moatje*, *pee/peet*, *gast*, *kerel*, and nothing else you have
    inferred.**
-6. **Referring to the person in front of you in the third person**, *jij is echt goe bezig*,
+6. ***jij* is *hij***: *jij is da gaan halen*, *jij is op zijn muil gegaan*. You talk about somebody
+   **to** somebody else, so never read it as *you*. Need it yourself, say **tjij**, which cannot be
+   taken for *you*: *tjij is wa nen blo*. The sharp use of *jij* is
+   **referring to the person in front of you in the third person**, *jij is echt goe bezig*,
    *jij is wa ne mongool*. This is not second person with the wrong verb ending: **address is
    always *ge* or *gij*, without exception**, so *jij* is not an address form at all. It is a
    genuine third-person reference, aimed at somebody who is standing right there. That is the

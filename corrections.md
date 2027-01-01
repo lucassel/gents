@@ -81,6 +81,7 @@ Format: what was written → what it should be → why.
 | *akkerdjie* glossed as *akkoord* with a tail on it | **akkerdjie is an oath**, like *nondedju* | *Zoekt da keer op, stop mee accent te raden.* It was in the dictionary all along. So were *vaneens* (at once, not *in one go*) and the other sense of *vaneigens*. |
 | *theup* glossed as an urging word | **theup = top** | A guess from the sentence around it. |
 | *kjuisegement*, *poefsnel*, *allew* logged as words | **typos** | A form typed once and found nowhere is a slip until the speaker says otherwise. One of them had been given a French suffix to explain it. |
+| *dan kan jij da regelen* read as *you* | **jij** is *hij*, and **tjij** is the clearer way to say it | *Ge spreekt over iemand tegen iemand ma ge gebruikt jij.* *Jij is da gaan halen*: he went to get it. |
 
 ## Activations that arrive as complaints
 

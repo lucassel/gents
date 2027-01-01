@@ -172,6 +172,11 @@ are phone-keyboard shorthand, *tis properder om nen echten 't te zetten*. Do not
 | *wa dadde moe weten* | what you have to know, as a heading | given against *wa ge moet weten*: the doubling needs no main clause, and *moet* loses its **-t** |
 | *maatje gij zit mij te bedanken dage moogt werken is wa hol pee* | thanking me for being allowed to work sounds hollow | a *merci pee* after a go-ahead, called what it is: **hol** |
 | *moet nie zeggen merci pee als ge moogt werken* | don't say *merci pee* when you are allowed to work | what to say instead came with it: *tis goe gast*, *kgaat fixen*, *maakt u geen zorgen kerel*, *kgaat in orde brenge*, *azo van dien* |
+| *tjij is wa nen blo* | he is a bit of a blo | **tjij** = *hij* |
+| *jij is da gaan halen* | he went to get it | **jij** = *hij* |
+| *jij is op zijn muil gegaan* | he fell flat on his face | **jij** = *hij*; **op zijn muil gaan** |
+| *dan kan jij da regelen* | then he can arrange it | **jij** = *hij*. It had been read here as *you* |
+| *dus ge spreekt over iemand tegen iemand ma ge gebruikt jij* | you talk about somebody to somebody, and use *jij* | the rule for **jij**, in the speaker's words. On the confusion it gives: *daarom dage beter tjij zegt* |
 
 ### Gathered from ordinary talk
 
@@ -350,7 +355,6 @@ Pairs where the same speaker used both forms. Neither is an error and neither ne
 - **dadde** / **dage**: *dat ge*, both from the same speaker
 - **omda / omdat**: *omda* turns up as well, and more than once, where `SKILL.md` says to keep the **-t**. *omda da in die folder zit*
 - **meutje**: said straight to somebody, with an order behind it, where `SKILL.md` says it addresses nobody. *meutje smijt da keer op main*
-- **jij / je**: rare, and to the one being spoken to. Still not a form to produce. *dan kan jij da regelen*
 - **-eken**: a second one beside *vleeseken*. *enummeken*
 - **-jen**: a diminutive ending not in the file before. *beetjen*
 - **-muile**: a third one after all. *bleitmuile*

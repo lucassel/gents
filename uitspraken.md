@@ -238,7 +238,6 @@ so they can be wrong. A quote can be a piece of a longer message.
 | *dik pee laat weten* | great, let them know | **dik** alone, as approval |
 | *da klinkt zotgoe* | that sounds insanely good | **zot-** glued on as an intensifier |
 | *ge zijt goe zot* | you're quite mad | **goe** as an intensifier |
-| *dan is addressables poefsnel* | then it is fast as a flash | **poefsnel** |
 | *waterkanon eeft genen koepel* | a water cannon has no turret | **genen** |
 | *das toch nog ne zalige port* | that is still a wonderful one to do | **zalig** as praise |
 | *ja proper ge zijt er aant raken* | nice, you are getting there | **proper** as approval; **er raken** |
